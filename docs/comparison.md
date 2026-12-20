@@ -1,4 +1,4 @@
-# 🧬 [cssComponents](https://github.com/csscomponents/csscomponents)
+# 🧬 [cssComponents/core](https://github.com/csscomponents/core)
 
 **The ergonomics of CSS-in-JS. The performance of plain CSS.**
 

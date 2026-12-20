@@ -47,7 +47,7 @@ function composeClassNames(className: string, otherClassNames: string | undefine
  *
  * @example
  * ```tsx
- * import { cssComponent } from "@csscomponents/csscomponents";
+ * import { cssComponent } from "@csscomponents/core";
  * import styles from "./Button.module.css";
  *
  * const StyledButton = cssComponent("button", styles.button, {

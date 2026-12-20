@@ -1,13 +1,13 @@
-# 🧬 [cssComponents](https://github.com/csscomponents/csscomponents)
+# 🧬 [cssComponents/core](https://github.com/csscomponents/core)
 
 **The ergonomics of CSS-in-JS. The performance of plain CSS.**
 
 [<img src="https://img.shields.io/badge/View_the-Quickstart_%E2%96%B6-forestgreen" style="height: 30px;" alt="View the Quickstart" />](./docs/quickstart.md)
 [<img src="https://img.shields.io/badge/How_It-Compares_%E2%96%B6-orange" style="height: 30px;" alt="How it Compares" />](./docs/comparison.md)
 
-[![NPM @cssComponents/cssComponents][npm-badge]](https://www.npmjs.com/package/@csscomponents/csscomponents)
-[![Git cssComponents/cssComponents][git-badge]](https://github.com/csscomponents/csscomponents)
-[![Size: <1kb unzipped][size-badge]](https://bundlephobia.com/package/%40csscomponents%2Fcsscomponents)
+[![NPM @cssComponents/core][npm-badge]](https://www.npmjs.com/package/@csscomponents/core)
+[![Git cssComponents/core][git-badge]](https://github.com/csscomponents/core)
+[![Size: <1kb unzipped][size-badge]](https://bundlephobia.com/package/%40csscomponents%2Fcore)
 [![License: ISC][license-badge]](https://opensource.org/license/isc)
 
 ---
@@ -17,11 +17,11 @@
 No new CSS syntax. No build plugins. No dependencies. No style engine running in your app.
 
 ```bash
-npm install @csscomponents/csscomponents
+npm install @csscomponents/core
 ```
 
 ```tsx
-import { cssComponent } from "@csscomponents/csscomponents";
+import { cssComponent } from "@csscomponents/core";
 import styles from './Backdrop.module.css';
 
 const CssBackdrop = cssComponent('div', styles.backdrop, {
@@ -69,7 +69,7 @@ It also pairs beautifully with heavier solutions: adopt it for a new project fro
 
 <!-- badges -->
 
-[npm-badge]: https://img.shields.io/badge/NPM-@cssComponents%2FcssComponents-darkslateblue
-[git-badge]: https://img.shields.io/badge/Git-cssComponents%2FcssComponents-steelblue
+[npm-badge]: https://img.shields.io/badge/NPM-@cssComponents%2Fcore-darkslateblue
+[git-badge]: https://img.shields.io/badge/Git-cssComponents%2Fcore-steelblue
 [size-badge]: https://img.shields.io/badge/Size-%3C_1kb_unzipped-olivedrab
 [license-badge]: https://img.shields.io/badge/License-ISC-slategray

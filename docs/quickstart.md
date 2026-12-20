@@ -1,4 +1,4 @@
-# 🧬 [cssComponents](https://github.com/csscomponents/csscomponents)
+# 🧬 [cssComponents/core](https://github.com/csscomponents/core)
 
 **The ergonomics of CSS-in-JS. The performance of plain CSS.**
 
@@ -43,7 +43,7 @@ Create the component with just the tag and the base class:
 
 ```tsx
 // Card.tsx
-import { cssComponent } from "@csscomponents/csscomponents";
+import { cssComponent } from "@csscomponents/core";
 import styles from "./Card.module.css";
 
 export const Card = cssComponent('section', styles.card);
@@ -84,7 +84,7 @@ Declare how CSS classNames map to props:
 
 ```tsx
 // Button.tsx
-import { cssComponent } from "@csscomponents/csscomponents";
+import { cssComponent } from "@csscomponents/core";
 import styles from "./Button.module.css";
 
 const CssButton = cssComponent('button', styles.button, {
@@ -143,7 +143,7 @@ Declare how CSS variables map to props:
 
 ```tsx
 // Button.tsx
-import { cssComponent } from "@csscomponents/csscomponents";
+import { cssComponent } from "@csscomponents/core";
 import styles from "./Button.module.css";
 
 const CssButton = cssComponent('button', styles.button, {
@@ -224,7 +224,7 @@ Declare both kinds of props on one component:
 
 ```tsx
 // Menu.tsx
-import { cssComponent } from "@csscomponents/csscomponents";
+import { cssComponent } from "@csscomponents/core";
 import styles from "./Menu.module.css";
 
 const CssMenu = cssComponent('div', styles.menu, {
@@ -295,7 +295,7 @@ Pass `Link` as the tag and declare the active-state className:
 
 ```tsx
 // NavLink.tsx
-import { cssComponent } from "@csscomponents/csscomponents";
+import { cssComponent } from "@csscomponents/core";
 import { Link } from "react-router";
 import styles from "./NavLink.module.css";
 
